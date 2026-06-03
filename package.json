@@ -1,0 +1,15 @@
+{
+  "name": "@anjali214215/rate-limiter",
+  "version": "1.0.0",
+  "description": "In-memory sliding window & token bucket rate limiter",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/tests/limiter.test.js"
+  },
+  "keywords": ["rate-limiter", "sliding-window", "token-bucket"],
+  "author": "Anjali",
+  "license": "MIT"
+}
